@@ -38,5 +38,3 @@ This Jupyter notebook performs an exploratory data analysis on the Algerian Fore
 3. Review summary statistics and visualizations to gain insights into the factors influencing forest fires in the Algerian region.
 
 ---
-
-This README provides a comprehensive guide to understanding and using the notebook for forest fire data analysis.
